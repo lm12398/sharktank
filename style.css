@@ -1,0 +1,108 @@
+/* تعيين الأساسيات */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl; /* لضبط الاتجاه من اليمين إلى اليسار */
+	 background-color: #F2F2F2; /* لون حليبي للخلفية */
+}
+
+/* تنسيق الهيدر ليكون بكامل عرض الصفحة */
+header {
+    background-color: white; /* إزالة اللون الأزرق */
+    padding: 15px 30px;
+    position: relative;
+    display: flex;
+    justify-content: space-between; /* توزيع العناصر بين الطرفين */
+    align-items: center;
+    width: 100%;
+    height: 70px; /* تثبيت ارتفاع الهيدر */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* تنسيق الشعار ليكون في الزاوية اليمنى مع إبعاده عن القائمة */
+.logo {
+    width: 100px;
+    height: auto;
+    position: absolute;
+    left: 70px; /* زيادة المسافة عن القائمة */
+    top: 50%;
+    transform: translateY(-50%); /* جعله في المنتصف عموديًا */
+}
+
+/* تنسيق القائمة */
+nav {
+    margin-right: 150px; /* إبعاد القائمة عن الشعار بشكل أكبر */
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px; /* زيادة التباعد بين عناصر القائمة */
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #003366; /* أزرق غامق */
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #007bff; /* أزرق فاتح */
+    background-color: #f2f2f2; /* خلفية رمادية فاتحة */
+    padding: 5px 10px; /* إضافة بعض التباعد ليبدو التأثير أجمل */
+    border-radius: 5px; /* زوايا مستديرة */
+
+}
+
+/* تنسيق النص داخل الصفحة */
+main {
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #333;
+}
+
+p {
+    color: #555;
+}
+
+/* تنسيق الخطوات */
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.step {
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 200px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background-color:#002147;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color:#D9D9D9  ;
+}

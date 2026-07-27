@@ -1,0 +1,117 @@
+/* ✅ تحسين سلاسة فتح وإغلاق الشريط الجانبي */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+    overflow-y: auto;
+    direction: rtl;
+    display: flex;
+    flex-direction: column;
+    
+    /* ✅ تحسين السلاسة بإضافة Opacity و Visibility */
+    opacity: 0;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 0.4s ease-in-out, opacity 0.3s ease-in-out, visibility 0.3s;
+}
+
+/* ✅ عند تفعيل الشريط */
+.sidebar.active {
+    opacity: 1;
+    transform: translateX(0);
+    visibility: visible;
+}
+
+/* ✅ تحسين زر التحكم في الشريط الجانبي */
+.sidebar-toggle {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background-color: #0066cc;
+    color: #fff;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1002;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+/* ✅ زر التحكم عند التحويم */
+.sidebar-toggle:hover {
+    background-color: #004c99;
+    transform: scale(1.1);
+}
+
+/* ✅ تحسين عناصر القائمة داخل الشريط الجانبي */
+.sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.sidebar-nav li {
+    width: 100%;
+    transition: background-color 0.2s ease-in-out;
+}
+
+/* ✅ تحسين تأثير التحويم لعناصر القائمة */
+.sidebar-nav a {
+    display: block;
+    padding: 15px 20px;
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.3s ease-in-out, padding-left 0.2s ease-in-out;
+}
+
+/* ✅ تأثير متحرك عند تمرير الماوس */
+.sidebar-nav a:hover {
+    background-color: #f0f5ff;
+    color: #0066cc;
+    padding-left: 25px;
+}
+
+/* ✅ إضافة تأثير انزلاق عند تمرير الماوس على الأيقونات */
+.sidebar-nav a i {
+    margin-left: 10px;
+    font-size: 18px;
+    min-width: 25px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* ✅ تحريك الأيقونة عند التحويم */
+.sidebar-nav a:hover i {
+    transform: translateX(5px);
+}
+
+/* ✅ تحسين الفوتر */
+.sidebar-footer {
+    padding: 15px;
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #eee;
+}
+
+/* ✅ تحسين التوافق مع الهواتف */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+    }
+}
